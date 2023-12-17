@@ -6,4 +6,4 @@ MoveFuns DAO 治理记录
 
 ### 2023
 
-#### [-3. Weekly Record](#)
+#### [-3. Weekly Record](#‐3.-Weekly-Summary)
